@@ -11,10 +11,4 @@
 
   <br />
 
-  <p>
-    <img src="https://vercel.app" alt="gitstats" />
-  </p>
-
-  <br />
-
 </div>
