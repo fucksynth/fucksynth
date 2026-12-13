@@ -6,7 +6,7 @@
     <img src="https://skillicons.dev/icons?i=c,cpp,cs,rust,python,js,ts&theme=dark" />
   </p>
   <p>
-    <img src="https://skillicons.dev/icons?i=nvim,vim,visualstudio,nodejs,docker,bash,powershell,sqlite,git,windows,linux" />
+    <img src="https://skillicons.dev/icons?i=cloudflare,nvim,vim,visualstudio,nodejs,docker,bash,powershell,sqlite,git,windows,linux" />
   </p>
 
   <br />
