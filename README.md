@@ -1,16 +1,26 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**fucksynth/fucksynth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <h2>fucksynth / backend & desktop dev, pentest specialist</h2>
 
-Here are some ideas to get you started:
+  <p>
+    <img src="https://skillicons.dev" alt="language" />
+  </p>
+  <p>
+    <img src="https://skillicons.dev" alt="tools" />
+  </p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <br />
+
+  <p>
+    <img src="https://vercel.app" alt="gitstats" />
+  </p>
+
+  <br />
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
+    <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
+    <img alt="github contribution grid snake animation" src="https://githubusercontent.com" />
+  </picture>
+
+</div>
