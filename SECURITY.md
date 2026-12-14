@@ -6,17 +6,17 @@ only the latest release gets fixes. older builds are not patched.
 
 ## reporting a vulnerability
 
-don't open a public issue, don't post it in the plugin chat and don't send a
+dont open a public issue, dont post it in the any chat and dont send a
 pull request with a fix before the report is handled.
 
-write to [t.me/fucksynth](https://t.me/fucksynth) with:
+write to directly to [t.me/fucksynth](https://t.me/fucksynth) with:
 
 - what it is: rce, path traversal, token leak, update channel hijack, ...
 - affected version and where you got it (release tag, commit hash)
 - steps to reproduce, or a small proof of concept
 - what an attacker gets
 
-you'll get an answer within a few days. once it's fixed, you're credited in the
+youll get an answer within a few days. once its fixed, youre credited in the
 release notes unless you ask not to be.
 
 ## scope
