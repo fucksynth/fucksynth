@@ -24,7 +24,7 @@
 
 <br />
 
-### what i'm building
+### my projects
 
 | project | | |
 | :--- | :--- | ---: |
