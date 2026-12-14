@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
   <h2>fucksynth</h2>
   <p>backend &amp; desktop dev · pentest specialist</p>
@@ -20,21 +20,43 @@
     <img src="https://skillicons.dev/icons?i=cloudflare%2Cneovim%2Cvim%2Cvisualstudio%2Cnodejs%2Cdocker%2Cbash%2Cpowershell%2Csqlite%2Cgit%2Cwindows%2Clinux&theme=light" alt="cloudflare, neovim, vim, visual studio, nodejs, docker, bash, powershell, sqlite, git, windows, linux" />
   </picture>
 
-</div>
-
-<br />
+  <br />
+  <br />
 
 ### my projects
 
-| project | | |
-| :--- | :--- | ---: |
-| **[spaceten web desktop](https://github.com/fucksynth/spaceten-web-desktop)** | **unofficial** spaceten desktop on rust & webview | ![commits](https://img.shields.io/github/commit-activity/y/fucksynth/spaceten-web-desktop?style=flat-square&label=commits&labelColor=161b22&color=30363d) |
-| **[fuckgram](https://github.com/fucksynth/fuckgram)** | telegram desktop client with plugins support | ![commits](https://img.shields.io/github/commit-activity/y/fucksynth/fuckgram?style=flat-square&label=commits&labelColor=161b22&color=30363d) |
-| **[spaceten studio](https://github.com/fucksynth/spaceten-studio)** | theme generator for spaceten profile themes | ![commits](https://img.shields.io/github/commit-activity/y/fucksynth/spaceten-studio?style=flat-square&label=commits&labelColor=161b22&color=30363d) |
-| **[fuckgram plugins](https://github.com/fucksynth/fuckgram-plugins)** | plugins for fuckgram | ![commits](https://img.shields.io/github/commit-activity/y/fucksynth/fuckgram-plugins?style=flat-square&label=commits&labelColor=161b22&color=30363d) |
-| **[spaceten ios](https://github.com/fucksynth/spaceten-ios)** | **unofficial** spaceten client for ios | ![commits](https://img.shields.io/github/commit-activity/y/fucksynth/spaceten-ios?style=flat-square&label=commits&labelColor=161b22&color=30363d) |
+<table align="center">
+  <tbody>
+    <tr>
+      <td align="left"><strong><a href="https://github.com/fucksynth/spaceten-web-desktop">spaceten web desktop</a></strong></td>
+      <td align="left"><strong>unofficial</strong> spaceten desktop on rust &amp; webview</td>
+      <td><img src="https://img.shields.io/github/commit-activity/y/fucksynth/spaceten-web-desktop?style=flat-square&label=commits&labelColor=161b22&color=30363d" alt="commits"></td>
+    </tr>
+    <tr>
+      <td align="left"><strong><a href="https://github.com/fucksynth/fuckgram">fuckgram</a></strong></td>
+      <td align="left">telegram desktop client with plugins support</td>
+      <td><img src="https://img.shields.io/github/commit-activity/y/fucksynth/fuckgram?style=flat-square&label=commits&labelColor=161b22&color=30363d" alt="commits"></td>
+    </tr>
+    <tr>
+      <td align="left"><strong><a href="https://github.com/fucksynth/spaceten-studio">spaceten studio</a></strong></td>
+      <td align="left">theme generator for spaceten profile themes</td>
+      <td><img src="https://img.shields.io/github/commit-activity/y/fucksynth/spaceten-studio?style=flat-square&label=commits&labelColor=161b22&color=30363d" alt="commits"></td>
+    </tr>
+    <tr>
+      <td align="left"><strong><a href="https://github.com/fucksynth/fuckgram-plugins">fuckgram plugins</a></strong></td>
+      <td align="left">plugins for fuckgram</td>
+      <td><img src="https://img.shields.io/github/commit-activity/y/fucksynth/fuckgram-plugins?style=flat-square&label=commits&labelColor=161b22&color=30363d" alt="commits"></td>
+    </tr>
+    <tr>
+      <td align="left"><strong><a href="https://github.com/fucksynth/spaceten-ios">spaceten ios</a></strong></td>
+      <td align="left"><strong>unofficial</strong> spaceten client for ios</td>
+      <td><img src="https://img.shields.io/github/commit-activity/y/fucksynth/spaceten-ios?style=flat-square&label=commits&labelColor=161b22&color=30363d" alt="commits"></td>
+    </tr>
+  </tbody>
+</table>
 
-<br />
+  <br />
+  <br />
 
 ### commits
 
@@ -43,11 +65,4 @@
   <img src="https://github-readme-stats.vercel.app/api?username=fucksynth&show_icons=true&hide=prs%2Cissues%2Ccontribs&hide_rank=true&hide_title=true&hide_border=true&theme=default&card_width=880" alt="commits and stars" />
 </picture>
 
-<!--
-  optional: commit habits and a full-year commit calendar, generated locally by
-  .github/workflows/metrics.yml. run the workflow once (actions -> metrics -> run
-  workflow), then uncomment the block below. delete the card above if you prefer
-  only the self-hosted variant.
-
-  <img src="metrics.svg" alt="commit habits and calendar" />
--->
+</div>
