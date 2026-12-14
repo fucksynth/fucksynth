@@ -61,8 +61,8 @@
 ### commits
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=fucksynth&show_icons=true&hide=prs%2Cissues%2Ccontribs&hide_rank=true&hide_title=true&hide_border=true&theme=github_dark&card_width=880" />
-  <img src="https://github-readme-stats.vercel.app/api?username=fucksynth&show_icons=true&hide=prs%2Cissues%2Ccontribs&hide_rank=true&hide_title=true&hide_border=true&theme=default&card_width=880" alt="commits and stars" align="center"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=fucksynth&show_icons=true&hide=prs%2Cissues%2Ccontribs&hide_rank=true&hide_title=true&hide_border=true&theme=github_dark&card_width=880" align="center" />
+  <img src="https://github-readme-stats.vercel.app/api?username=fucksynth&show_icons=true&hide=prs%2Cissues%2Ccontribs&hide_rank=true&hide_title=true&hide_border=true&theme=default&card_width=880" alt="commits and stars" align="center" />
 </picture>
 
 </div>
