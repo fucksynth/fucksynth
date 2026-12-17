@@ -33,6 +33,16 @@
       <td><img src="https://img.shields.io/github/commit-activity/y/fucksynth/spaceten-web-desktop?style=flat-square&label=commits&labelColor=161b22&color=30363d" alt="commits"></td>
     </tr>
     <tr>
+      <td align="left"><strong><a href="https://github.com/fucksynth/spaceten-ios">spaceten ios</a></strong></td>
+      <td align="left"><strong>unofficial</strong> spaceten client for ios</td>
+      <td><img src="https://img.shields.io/github/commit-activity/y/fucksynth/spaceten-ios?style=flat-square&label=commits&labelColor=161b22&color=30363d" alt="commits"></td>
+    </tr>
+    <tr>
+      <td align="left"><strong><a href="https://github.com/fucksynth/spaceten-api">spaceten api</a></strong></td>
+      <td align="left"><strong>unofficial</strong> spaceten api documentation</td>
+      <td><img src="https://img.shields.io/github/commit-activity/y/fucksynth/spaceten-api?style=flat-square&label=commits&labelColor=161b22&color=30363d" alt="commits"></td>
+    </tr>
+    <tr>
       <td align="left"><strong><a href="https://github.com/fucksynth/fuckgram">fuckgram</a></strong></td>
       <td align="left">telegram desktop client with plugins support</td>
       <td><img src="https://img.shields.io/github/commit-activity/y/fucksynth/fuckgram?style=flat-square&label=commits&labelColor=161b22&color=30363d" alt="commits"></td>
@@ -46,16 +56,6 @@
       <td align="left"><strong><a href="https://github.com/fucksynth/fuckgram-plugins">fuckgram plugins</a></strong></td>
       <td align="left">plugins for fuckgram</td>
       <td><img src="https://img.shields.io/github/commit-activity/y/fucksynth/fuckgram-plugins?style=flat-square&label=commits&labelColor=161b22&color=30363d" alt="commits"></td>
-    </tr>
-    <tr>
-      <td align="left"><strong><a href="https://github.com/fucksynth/spaceten-ios">spaceten ios</a></strong></td>
-      <td align="left"><strong>unofficial</strong> spaceten client for ios</td>
-      <td><img src="https://img.shields.io/github/commit-activity/y/fucksynth/spaceten-ios?style=flat-square&label=commits&labelColor=161b22&color=30363d" alt="commits"></td>
-    </tr>
-    <tr>
-      <td align="left"><strong><a href="https://github.com/fucksynth/spaceten-api">spaceten api</a></strong></td>
-      <td align="left"><strong>unofficial</strong> spaceten api documentation</td>
-      <td><img src="https://img.shields.io/github/commit-activity/y/fucksynth/spaceten-api?style=flat-square&label=commits&labelColor=161b22&color=30363d" alt="commits"></td>
     </tr>
   </tbody>
 </table>
