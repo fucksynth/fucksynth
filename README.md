@@ -52,6 +52,11 @@
       <td align="left"><strong>unofficial</strong> spaceten client for ios</td>
       <td><img src="https://img.shields.io/github/commit-activity/y/fucksynth/spaceten-ios?style=flat-square&label=commits&labelColor=161b22&color=30363d" alt="commits"></td>
     </tr>
+    <tr>
+      <td align="left"><strong><a href="https://github.com/fucksynth/spaceten-api">spaceten api</a></strong></td>
+      <td align="left"><strong>unofficial</strong> spaceten api documentation</td>
+      <td><img src="https://img.shields.io/github/commit-activity/y/fucksynth/spaceten-api?style=flat-square&label=commits&labelColor=161b22&color=30363d" alt="commits"></td>
+    </tr>
   </tbody>
 </table>
 
