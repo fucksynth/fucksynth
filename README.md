@@ -17,7 +17,7 @@
   <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cloudflare%2Cneovim%2Cvim%2Cvisualstudio%2Cnodejs%2Cdocker%2Cbash%2Cpowershell%2Csqlite%2Cgit%2Cwindows%2Clinux&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=cloudflare%2Cneovim%2Cvim%2Cvisualstudio%2Cnodejs%2Cdocker%2Cbash%2Cpowershell%2Csqlite%2Cgit%2Cwindows%2Clinux&theme=light" alt="cloudflare, neovim, vim, visual studio, nodejs, docker, bash, powershell, sqlite, git, windows, linux" />
+    <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=fucksynth&theme=dark&hide_border=true&card_width=200&card_height=200&hide_total_contributions=true&hide_longest_streak=true" alt="GitHub Streak" /></a>
   </picture>
 
   <br />
