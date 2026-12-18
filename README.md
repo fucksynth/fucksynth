@@ -65,11 +65,11 @@
 
 ### commits
 <p>
-  <picture>
+  <picture style="vertical-align: top;">
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=fucksynth&show_icons=true&hide=prs%2Cissues%2Ccontribs&hide_rank=true&hide_title=true&hide_border=true&theme=github_dark&card_width=300" />
     <img src="https://github-readme-stats.vercel.app/api?username=fucksynth&show_icons=true&hide=prs%2Cissues%2Ccontribs&hide_rank=true&hide_title=true&hide_border=true&theme=default&card_width=300" alt="GitHub Stats" />
   </picture>
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=fucksynth&hide_border=true&card_width=200&card_height=200&background=00000000&currStreakNum=FB8C00&hide_total_contributions=true&hide_longest_streak=true" alt="GitHub Streak" /></a>
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=fucksynth&hide_border=true&card_width=200&card_height=200&background=00000000&currStreakNum=FB8C00&hide_total_contributions=true&hide_longest_streak=true" alt="GitHub Streak" style="vertical-align: top;" /></a>
 </p>
 
 </div>
