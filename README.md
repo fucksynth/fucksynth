@@ -17,7 +17,6 @@
   <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cloudflare%2Cneovim%2Cvim%2Cvisualstudio%2Cnodejs%2Cdocker%2Cbash%2Cpowershell%2Csqlite%2Cgit%2Cwindows%2Clinux&theme=dark" />
-    <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=fucksynth&theme=dark&hide_border=true&card_width=200&card_height=200&hide_total_contributions=true&hide_longest_streak=true" alt="GitHub Streak" /></a>
   </picture>
 
   <br />
@@ -64,12 +63,11 @@
   <br />
 
 ### commits
-<p allign="center">
+<p align="center">
   <picture align="left">
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=fucksynth&show_icons=true&hide=prs%2Cissues%2Ccontribs&hide_rank=true&hide_title=true&hide_border=true&theme=github_dark&card_width=300" />
-    <img src="https://github-readme-stats.vercel.app/api?username=fucksynth&show_icons=true&hide=prs%2Cissues%2Ccontribs&hide_rank=true&hide_title=true&hide_border=true&theme=default&card_width=300" alt="commits and stars" />
   </picture>
-    <img src="https://streak-stats.demolab.com/?user=fucksynth&theme=dark" alt="GitHub Streak" />
+  <a href="https://git.io/streak-stats" align="right"><img src="https://streak-stats.demolab.com?user=fucksynth&hide_border=true&card_width=200&card_height=200&background=00000000&currStreakNum=FB8C00&hide_total_contributions=true&hide_longest_streak=true" alt="GitHub Streak" /></a>
   </a>
 </p>
 
